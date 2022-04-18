@@ -4,8 +4,8 @@ The BSPD is a non-programmable circuit which is embedded in the Tractive System 
 The BSPD resets itself if the opening condition is no longer present for more than 10 s.
 
 # PCB design with JLCPCB
-JLCPCB (https://jlcpcb.com/HAR) is a company that focuses in prototyping PCBs and SMT assembly. JLCPCB guarantees quality, high precision, and fast board production, which was the primary reason we selected this company for the PCB production.
+JLCPCB (https://jlcpcb.com/) is a company that focuses in prototyping PCBs and SMT assembly. JLCPCB guarantees quality, high precision, and fast board production, which was the primary reason we selected this company for the PCB production.
 
-JLCPCB's website (https://jlcpcb.com/) offers a service that allows users to upload the Gerber file required for manufacturing, after which, there are numerous configurations that can be managed to meet the needs of the user, such as layers, delivery format, pcb color, and so on.
+JLCPCB's website (https://jlcpcb.com/) offers a service that allows users to upload the Gerber file required for manufacturing, after which, there are numerous configurations that can be managed to meet the needs of the user, such as layers, delivery format, PCB color, and so on.
 
-One of their standout features is that users can include a pcb stencil in their order and configure it on the website.
+One of their standout features on their website (https://jlcpcb.com/) is that users can include a PCB stencil in their order and configure it on the website, which make JLCPCB services one the best quality PCB providers. 
